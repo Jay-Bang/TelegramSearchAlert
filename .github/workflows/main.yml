@@ -3,7 +3,7 @@ name: Telegram Ranking Bot
 on:
   schedule:
     # Runs every 10 minutes
-    - cron: '0,10,20,30,40,50 * * * *'
+    - cron: '*/10 * * * *'
   workflow_dispatch: # Allow manual trigger
 
 jobs:
