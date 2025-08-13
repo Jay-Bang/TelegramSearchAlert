@@ -22,7 +22,7 @@ async def get_realtime_rankings():
         r = await client.get(api_url)
         r.raise_for_status()
     data = r.json()
-    state_to_icon = {"s": "➖", "n": "", "+": "⬆️", "-": "⬇️"}
+    state_to_icon = {"s": "➖", "n": "🆕", "+": "⬆️", "-": "⬇️"}
     rankings_list = []
     for item in data.get("top10", []):
         rank = item.get("rank")
