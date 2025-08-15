@@ -19,8 +19,8 @@
 
 ```mermaid
 graph TD;
-    A["Cloudflare Cron Trigger\n(10분 간격)"] --> B["Render.com 웹 서비스\n(FastAPI on Uvicorn)"];
-    B --> C["Signal API\n(api.signal.bz)"];
+    A["Cloudflare Cron Trigger<br>(10분 간격)"] --> B["Render.com 웹 서비스<br>(FastAPI on Uvicorn)"];
+    B --> C["Signal API<br>(api.signal.bz)"];
     B --> D["Telegram Bot API"];
 ```
 
