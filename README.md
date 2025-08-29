@@ -1,5 +1,7 @@
 # 텔레그램 실시간 검색어 알림 봇
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-0.100.0-green?logo=fastapi) ![Render](https://img.shields.io/badge/Render-46E3B7?logo=render&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white) ![Telegram](https://img.shields.io/badge/Telegram-26A5E4?logo=telegram)
+
 ## 1. 프로젝트 개요
 
 실시간 검색어 순위 변동을 10분 간격으로 모니터링하여, 지정된 텔레그램 채널로 알림을 전송하는 자동화 봇입니다. FastAPI 기반의 API 서버를 Render.com에 배포하고, Cloudflare Cron Triggers를 통해 주기적으로 작업을 스케줄링하는 서버리스 아키텍처로 구현되었습니다.
@@ -48,8 +50,8 @@ graph TD;
 2. **저장소 클론:**
 
    ```bash
-   git clone https://github.com/your-username/TelegramAlert.git
-   cd TelegramAlert
+   git clone https://github.com/Jay-Bang/TelegramSearchAlert.git
+   cd TelegramSearchAlert
    ```
 
 3. **가상 환경 생성 및 활성화:**
@@ -145,3 +147,12 @@ uvicorn app:app --reload --env-file .env
 - **상태 저장 및 비교 로직 강화:** 현재는 호출될 때마다 무조건 메시지를 보내지만, 외부 DB(예: Redis, Vercel KV)와 연동하여 이전 순위와 비교, 실제로 변동이 있을 때만 알림을 보내는 고도화된 로직 구현
 - **사용자 인터랙션 추가:** 텔레그램 봇 명령어를 통해 특정 키워드 알림을 구독/해지하거나, 알림 주기를 동적으로 변경하는 기능 추가
 - **모니터링 및 로깅:** FastAPI 미들웨어를 사용하여 API 요청/응답 로깅 및 오류 발생 시 알림을 받는 모니터링 시스템 구축
+
+## 9. 실행 결과 (Screenshots)
+
+<p align="center">
+  <img src="assets/TelegramSearchAlert_scr_1.png" alt="봇 알림" width="200"/>
+  <img src="assets/TelegramSearchAlert_scr_2.png" alt="봇 채팅 내역" width="200"/>
+  <img src="assets/TelegramSearchAlert_scr_3.png" alt="링크 클릭" width="200"/>
+  <img src="assets/TelegramSearchAlert_scr_4.png" alt="뉴스 요약 페이지" width="200"/>
+</p>

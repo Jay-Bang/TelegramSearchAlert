@@ -1,5 +1,19 @@
-# 설정 파일
+# Dependencies
+/venv
+/env
+/virtual
+.venv
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Application specific
+last_check.txt
 config.py
 
-# 파이썬 캐시 파일
-__pycache__/
+# OS generated files
+.DS_Store
